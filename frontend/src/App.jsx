@@ -187,7 +187,7 @@ const router = createBrowserRouter([
   {
     path: '/',
     // change this during exam 
-    element: <Login/>
+    element: <RegistrationLogin/>
   },
   {
     path:'/student/registration',
