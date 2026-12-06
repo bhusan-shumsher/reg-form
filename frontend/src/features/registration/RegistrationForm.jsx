@@ -98,7 +98,7 @@ export default function RegistrationForm(){
                 values={[
                     {placeholder: 'BESE', value: 'BESE'},
                     {placeholder: 'BEIT', value:'BEIT'},
-                    {placeholder: 'BEICE', value:'BE IC'},
+                    {placeholder: 'BEIC', value:'BEIC'},
                     {placeholder: 'BECIVIL', value:'BECIVIL'},
                     {placeholder:'B.Arch',value:'BARCH'},
                     {placeholder: 'BECE', value:'BECE'},
