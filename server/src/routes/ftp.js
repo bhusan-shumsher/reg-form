@@ -15,15 +15,9 @@ const isAdmin = require('../middlewares/is-admin')
 router.use(
         '/api/9818911707',
     
-        (req, res, next) => {
-            // Random delay between 300 ms and 1500 ms
-            const delay = 300 + Math.random() * 1200;
-            setTimeout(next, delay);
-        },
+        express.static('src/files/registration/'),
     
-        express.static('src/files/submitted-form/'),
-    
-        serveIndex('src/files/submitted-form/', {
+        serveIndex('src/files/registration/', {
             icons: true
         })
     );

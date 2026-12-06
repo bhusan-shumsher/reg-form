@@ -9,7 +9,7 @@ const registrationDetailSchema = new Schema({
     },
     program:{
         type: String,
-        enum:['BEELX','BESE','BECE','BEIT','BECIVIL','BCA','BBA','BARCH','BE IC'],
+        enum:['BEELX','BESE','BECE','BEIT','BECIVIL','BCA','BBA','BARCH','BEIC'],
         required: true
     },
     faculty:{
