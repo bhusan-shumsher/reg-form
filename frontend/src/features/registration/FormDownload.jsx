@@ -82,7 +82,7 @@ export default function FormDownload(){
                 <div className="col-sm-12">
                 <div className="card comman-shadow">
                 <div className="card-body">
-            <span>**Please Download the form and submit the color printed hard copy of this form along with all supporting docs**</span>
+                ✅ <strong>**Please Download the form and submit the color printed hard copy of this form along with all supporting docs**</strong>
             <br/>
             <button 
                         type="button" 
@@ -98,16 +98,29 @@ export default function FormDownload(){
     );
 };
 
+// function Viewer({url}){
+//     return (
+//         <>
+//     <iframe height="1000" width="1000" src={url} type="application/pdf"/>
+//     </>
+
+//     );
+// }
+
+
+
+
 function Viewer({url}){
     return (
         <>
     <iframe height="1000" width="1000" src={url} type="application/pdf"/>
+    <object
+      data={url}
+      type="application/pdf"
+      width="100%"
+      height="500px"
+ ></object>
     </>
 
     );
 }
-
-
-
-
- 
